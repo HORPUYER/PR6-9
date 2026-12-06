@@ -1,0 +1,8 @@
+<resources>
+    <plurals name="paint_liters">
+        <item quantity="one">Округлённая оценка: %1$s литр краски</item>
+        <item quantity="few">Округлённая оценка: %1$s литра краски</item>
+        <item quantity="many">Округлённая оценка: %1$s литров краски</item>
+        <item quantity="other">Округлённая оценка: %1$s литра краски</item>
+    </plurals>
+</resources>

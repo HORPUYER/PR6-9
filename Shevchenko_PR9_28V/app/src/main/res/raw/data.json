@@ -1,0 +1,38 @@
+{
+  "planets": [
+    {
+      "id": 1,
+      "name": "Земля",
+      "diameterKm": 12742,
+      "hasAtmosphere": true,
+      "orbit": {
+        "distanceMkm": 149.6,
+        "periodDays": 365
+      },
+      "moons": ["Луна"]
+    },
+    {
+      "id": 2,
+      "name": "Юпитер",
+      "diameterKm": 142984,
+      "hasAtmosphere": true,
+      "orbit": {
+        "distanceMkm": 778.5,
+        "periodDays": 4333
+      },
+      "moons": ["Европа", "Ганимед", "Ио", "Каллисто"]
+    },
+    {
+      "id": 3,
+      "name": "Марс",
+      "diameterKm": 6779,
+      "hasAtmosphere": true,
+      "orbit": {
+        "distanceMkm": 227.9,
+        "periodDays": 687
+      },
+      "moons": ["Фобос", "Деймос"]
+    }
+  ],
+  "total": 3
+}

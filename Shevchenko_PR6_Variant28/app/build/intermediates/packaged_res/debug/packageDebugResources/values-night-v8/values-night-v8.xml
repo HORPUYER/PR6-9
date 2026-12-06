@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_accent">#F0BC65</color>
+    <color name="color_primary">#D98255</color>
+    <color name="color_primary_dark">#8C482A</color>
+    <color name="screen_background">#211D1A</color>
+    <color name="text_primary">#F5EDE5</color>
+    <style name="Theme.RoomPaint" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryVariant">@color/color_primary_dark</item>
+        <item name="colorSecondary">@color/color_accent</item>
+        <item name="android:statusBarColor">@color/color_primary_dark</item>
+        <item name="android:navigationBarColor">@color/screen_background</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

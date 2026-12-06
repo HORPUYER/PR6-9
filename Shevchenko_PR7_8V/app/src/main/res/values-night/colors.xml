@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_night_primary">#8CD5B7</color>
+    <color name="md_theme_night_onPrimary">#003828</color>
+    <color name="md_theme_night_primaryContainer">#00513C</color>
+    <color name="md_theme_night_onPrimaryContainer">#A7F2D3</color>
+    <color name="md_theme_night_secondary">#B3CCBF</color>
+    <color name="md_theme_night_onSecondary">#1F352B</color>
+    <color name="md_theme_night_surface">#0F1512</color>
+    <color name="md_theme_night_onSurface">#DEE4DF</color>
+    <color name="md_theme_night_surfaceVariant">#404944</color>
+    <color name="md_theme_night_onSurfaceVariant">#BFC9C2</color>
+
+    <color name="answer_correct_bg">#133822</color>
+    <color name="answer_correct_stroke">#81C995</color>
+    <color name="answer_wrong_bg">#421816</color>
+    <color name="answer_wrong_stroke">#F28B82</color>
+</resources>

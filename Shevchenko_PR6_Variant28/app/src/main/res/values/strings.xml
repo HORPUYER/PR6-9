@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Краска для комнаты</string>
+    <string name="title_main">Расчёт краски для комнаты</string>
+    <string name="title_second">Результат расчёта</string>
+    <string name="label_length">Длина, м</string>
+    <string name="label_width">Ширина, м</string>
+    <string name="label_height">Высота, м</string>
+    <string name="hint_length">Например, 5,5</string>
+    <string name="hint_width">Например, 4</string>
+    <string name="hint_height">Например, 2,7</string>
+    <string name="btn_calculate">Рассчитать</string>
+    <string name="btn_next">Подробнее</string>
+    <string name="btn_back">Назад</string>
+    <string name="desc_paint">Иллюстрация банки краски и малярного валика. Нажмите для подсказки</string>
+    <string name="desc_paint_result">Иллюстрация результата расчёта краски</string>
+    <string name="paint_tip">Введите длину, ширину и высоту комнаты в метрах. Все значения должны быть больше нуля.</string>
+    <string name="result_main">Площадь стен: %1$s м²\nНеобходимое количество краски: %2$s л</string>
+    <string name="result_area">Площадь стен: %1$s м²</string>
+    <string name="result_liters_exact">Точный расчёт: %1$s л краски</string>
+    <string name="error_required">Заполните поле «%1$s»</string>
+    <string name="error_number">Введите корректное число</string>
+    <string name="error_positive">Значение должно быть больше нуля</string>
+    <string name="error_check_fields">Проверьте введённые значения</string>
+    <string name="error_received_data">Не удалось получить корректные данные</string>
+    <string-array name="calculation_notes">
+        <item>Расчёт выполнен для четырёх стен без вычета окон и дверей.</item>
+        <item>Норма расхода краски принята равной 0,1 литра на квадратный метр.</item>
+    </string-array>
+</resources>

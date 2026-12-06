@@ -1,0 +1,128 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.pr_shevchenko"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\Users\matve\.gradle\caches\8.13\transforms\de87a15b4b7f14f56c7ca3898715fe88\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.pr_shevchenko.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\Users\matve\.gradle\caches\8.13\transforms\de87a15b4b7f14f56c7ca3898715fe88\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\Users\matve\.gradle\caches\8.13\transforms\de87a15b4b7f14f56c7ca3898715fe88\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.pr_shevchenko.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\Users\matve\.gradle\caches\8.13\transforms\de87a15b4b7f14f56c7ca3898715fe88\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\Users\matve\.gradle\caches\8.13\transforms\de87a15b4b7f14f56c7ca3898715fe88\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:3:5-15:19
+18        android:allowBackup="true"
+18-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:4:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.9.0] C:\Users\matve\.gradle\caches\8.13\transforms\de87a15b4b7f14f56c7ca3898715fe88\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:label="@string/app_name"
+22-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:5:9-41
+23        android:supportsRtl="true"
+23-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:6:9-35
+24        android:testOnly="true"
+25        android:theme="@style/Theme.RoomPaint" >
+25-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:7:9-47
+26        <activity
+26-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:8:9-77
+27            android:name="com.example.pr_shevchenko.SecondActivity"
+27-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:8:19-49
+28            android:exported="false" />
+28-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:8:50-74
+29        <activity
+29-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:9:9-14:20
+30            android:name="com.example.pr_shevchenko.MainActivity"
+30-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:9:19-47
+31            android:exported="true" >
+31-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:9:48-71
+32            <intent-filter>
+32-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:10:13-13:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:11:17-69
+33-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:11:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:12:17-77
+35-->D:\KipFin\Povol\Shevchenko_PR6_Variant28\Shevchenko_PR6_Variant28\app\src\main\AndroidManifest.xml:12:27-74
+36            </intent-filter>
+37        </activity>
+38
+39        <provider
+39-->[androidx.emoji2:emoji2:1.2.0] C:\Users\matve\.gradle\caches\8.13\transforms\a9524d884b4a0e986b47d4357240a51b\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+40            android:name="androidx.startup.InitializationProvider"
+40-->[androidx.emoji2:emoji2:1.2.0] C:\Users\matve\.gradle\caches\8.13\transforms\a9524d884b4a0e986b47d4357240a51b\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+41            android:authorities="com.example.pr_shevchenko.androidx-startup"
+41-->[androidx.emoji2:emoji2:1.2.0] C:\Users\matve\.gradle\caches\8.13\transforms\a9524d884b4a0e986b47d4357240a51b\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+42            android:exported="false" >
+42-->[androidx.emoji2:emoji2:1.2.0] C:\Users\matve\.gradle\caches\8.13\transforms\a9524d884b4a0e986b47d4357240a51b\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+43            <meta-data
+43-->[androidx.emoji2:emoji2:1.2.0] C:\Users\matve\.gradle\caches\8.13\transforms\a9524d884b4a0e986b47d4357240a51b\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+44                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+44-->[androidx.emoji2:emoji2:1.2.0] C:\Users\matve\.gradle\caches\8.13\transforms\a9524d884b4a0e986b47d4357240a51b\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+45                android:value="androidx.startup" />
+45-->[androidx.emoji2:emoji2:1.2.0] C:\Users\matve\.gradle\caches\8.13\transforms\a9524d884b4a0e986b47d4357240a51b\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+46            <meta-data
+46-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\matve\.gradle\caches\8.13\transforms\c6612916ff040cbcad65cc0281fb91d7\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+47                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+47-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\matve\.gradle\caches\8.13\transforms\c6612916ff040cbcad65cc0281fb91d7\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+48                android:value="androidx.startup" />
+48-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\matve\.gradle\caches\8.13\transforms\c6612916ff040cbcad65cc0281fb91d7\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+49            <meta-data
+49-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+50                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+50-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+51                android:value="androidx.startup" />
+51-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+52        </provider>
+53
+54        <receiver
+54-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+55            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+55-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+56            android:directBootAware="false"
+56-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+57            android:enabled="true"
+57-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+58            android:exported="true"
+58-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+59            android:permission="android.permission.DUMP" >
+59-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+60            <intent-filter>
+60-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+61                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+61-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+61-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+62            </intent-filter>
+63            <intent-filter>
+63-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+64                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+64-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+64-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+65            </intent-filter>
+66            <intent-filter>
+66-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+67                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+67-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+67-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+68            </intent-filter>
+69            <intent-filter>
+69-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+70                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\matve\.gradle\caches\8.13\transforms\405fde68d6fee8c1f66fafcac74ecd90\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+71            </intent-filter>
+72        </receiver>
+73    </application>
+74
+75</manifest>

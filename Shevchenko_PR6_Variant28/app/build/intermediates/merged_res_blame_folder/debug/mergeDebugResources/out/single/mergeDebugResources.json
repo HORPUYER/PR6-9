@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.pr_shevchenko.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.pr_shevchenko.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\matve\\.gradle\\daemon\\8.13\\com.example.pr_shevchenko.app-debug-31:\\layout_activity_second.xml.flat",
+        "source": "C:\\Users\\matve\\.gradle\\daemon\\8.13\\com.example.pr_shevchenko.app-main-33:\\layout\\activity_second.xml"
+    },
+    {
+        "merged": "C:\\Users\\matve\\.gradle\\daemon\\8.13\\com.example.pr_shevchenko.app-debug-31:\\drawable_ic_paint_main.xml.flat",
+        "source": "C:\\Users\\matve\\.gradle\\daemon\\8.13\\com.example.pr_shevchenko.app-main-33:\\drawable\\ic_paint_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\matve\\.gradle\\daemon\\8.13\\com.example.pr_shevchenko.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\matve\\.gradle\\daemon\\8.13\\com.example.pr_shevchenko.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\matve\\.gradle\\daemon\\8.13\\com.example.pr_shevchenko.app-debug-31:\\drawable_ic_paint_result.xml.flat",
+        "source": "C:\\Users\\matve\\.gradle\\daemon\\8.13\\com.example.pr_shevchenko.app-main-33:\\drawable\\ic_paint_result.xml"
+    }
+]

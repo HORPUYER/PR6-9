@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/screen_padding"
+    android:background="@color/screen_background">
+
+    <TextView
+        android:id="@+id/tvTitleMain"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/title_main"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/title_size"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivPaint"
+        android:layout_width="@dimen/illustration_size"
+        android:layout_height="@dimen/illustration_size"
+        android:layout_marginTop="@dimen/standard_spacing"
+        android:contentDescription="@string/desc_paint"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_paint_main"
+        app:layout_constraintTop_toBottomOf="@id/tvTitleMain"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineFields"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.35" />
+
+    <TextView
+        android:id="@+id/tvLabelLength"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/small_spacing"
+        android:text="@string/label_length"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/body_size"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guidelineFields"
+        app:layout_constraintTop_toTopOf="@id/etLength"
+        app:layout_constraintBottom_toBottomOf="@id/etLength" />
+
+    <EditText
+        android:id="@+id/etLength"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_length"
+        android:inputType="numberDecimal|numberSigned"
+        android:singleLine="true"
+        android:textSize="@dimen/body_size"
+        app:layout_constraintStart_toEndOf="@id/guidelineFields"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivPaint" />
+
+    <TextView
+        android:id="@+id/tvLabelWidth"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/small_spacing"
+        android:text="@string/label_width"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/body_size"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guidelineFields"
+        app:layout_constraintTop_toTopOf="@id/etWidth"
+        app:layout_constraintBottom_toBottomOf="@id/etWidth" />
+
+    <EditText
+        android:id="@+id/etWidth"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/small_spacing"
+        android:hint="@string/hint_width"
+        android:inputType="numberDecimal|numberSigned"
+        android:singleLine="true"
+        android:textSize="@dimen/body_size"
+        app:layout_constraintStart_toEndOf="@id/guidelineFields"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etLength" />
+
+    <TextView
+        android:id="@+id/tvLabelHeight"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/small_spacing"
+        android:text="@string/label_height"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/body_size"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guidelineFields"
+        app:layout_constraintTop_toTopOf="@id/etHeight"
+        app:layout_constraintBottom_toBottomOf="@id/etHeight" />
+
+    <EditText
+        android:id="@+id/etHeight"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/small_spacing"
+        android:hint="@string/hint_height"
+        android:inputType="numberDecimal|numberSigned"
+        android:singleLine="true"
+        android:textSize="@dimen/body_size"
+        app:layout_constraintStart_toEndOf="@id/guidelineFields"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etWidth" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/standard_spacing"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/body_size"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/etHeight"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_calculate"
+        app:layout_constraintTop_toBottomOf="@id/tvResult"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnNext"
+        app:layout_constraintHorizontal_chainStyle="spread_inside" />
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_next"
+        app:layout_constraintTop_toTopOf="@id/btnCalculate"
+        app:layout_constraintBottom_toBottomOf="@id/btnCalculate"
+        app:layout_constraintStart_toEndOf="@id/btnCalculate"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="standard_spacing">18dp</dimen>
+    <dimen name="small_spacing">8dp</dimen>
+    <dimen name="illustration_size">132dp</dimen>
+    <dimen name="title_size">24sp</dimen>
+    <dimen name="body_size">16sp</dimen>
+</resources>

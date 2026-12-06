@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Светлая тема -->
+    <color name="md_theme_light_primary">#1E6B52</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#A7F2D3</color>
+    <color name="md_theme_light_onPrimaryContainer">#002116</color>
+    <color name="md_theme_light_secondary">#4C6358</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_surface">#F5FBF6</color>
+    <color name="md_theme_light_onSurface">#171D1A</color>
+    <color name="md_theme_light_surfaceVariant">#DBE5DE</color>
+    <color name="md_theme_light_onSurfaceVariant">#404944</color>
+
+    <!-- Цвета индикации правильного/неправильного перевода (Вариант 8) -->
+    <color name="answer_correct_bg">#E6F4EA</color>
+    <color name="answer_correct_stroke">#1E8E3E</color>
+    <color name="answer_wrong_bg">#FCE8E6</color>
+    <color name="answer_wrong_stroke">#D93025</color>
+</resources>

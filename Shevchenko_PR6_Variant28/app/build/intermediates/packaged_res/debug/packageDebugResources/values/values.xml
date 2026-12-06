@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calculation_notes">
+        <item>Расчёт выполнен для четырёх стен без вычета окон и дверей.</item>
+        <item>Норма расхода краски принята равной 0,1 литра на квадратный метр.</item>
+    </string-array>
+    <color name="color_accent">#E5A33B</color>
+    <color name="color_primary">#A64B24</color>
+    <color name="color_primary_dark">#783316</color>
+    <color name="screen_background">#FFF9F2</color>
+    <color name="text_primary">#29231F</color>
+    <dimen name="body_size">16sp</dimen>
+    <dimen name="illustration_size">132dp</dimen>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="small_spacing">8dp</dimen>
+    <dimen name="standard_spacing">18dp</dimen>
+    <dimen name="title_size">24sp</dimen>
+    <plurals name="paint_liters">
+        <item quantity="one">Округлённая оценка: %1$s литр краски</item>
+        <item quantity="few">Округлённая оценка: %1$s литра краски</item>
+        <item quantity="many">Округлённая оценка: %1$s литров краски</item>
+        <item quantity="other">Округлённая оценка: %1$s литра краски</item>
+    </plurals>
+    <string name="app_name">Краска для комнаты</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_calculate">Рассчитать</string>
+    <string name="btn_next">Подробнее</string>
+    <string name="desc_paint">Иллюстрация банки краски и малярного валика. Нажмите для подсказки</string>
+    <string name="desc_paint_result">Иллюстрация результата расчёта краски</string>
+    <string name="error_check_fields">Проверьте введённые значения</string>
+    <string name="error_number">Введите корректное число</string>
+    <string name="error_positive">Значение должно быть больше нуля</string>
+    <string name="error_received_data">Не удалось получить корректные данные</string>
+    <string name="error_required">Заполните поле «%1$s»</string>
+    <string name="hint_height">Например, 2,7</string>
+    <string name="hint_length">Например, 5,5</string>
+    <string name="hint_width">Например, 4</string>
+    <string name="label_height">Высота, м</string>
+    <string name="label_length">Длина, м</string>
+    <string name="label_width">Ширина, м</string>
+    <string name="paint_tip">Введите длину, ширину и высоту комнаты в метрах. Все значения должны быть больше нуля.</string>
+    <string name="result_area">Площадь стен: %1$s м²</string>
+    <string name="result_liters_exact">Точный расчёт: %1$s л краски</string>
+    <string name="result_main">Площадь стен: %1$s м²\nНеобходимое количество краски: %2$s л</string>
+    <string name="title_main">Расчёт краски для комнаты</string>
+    <string name="title_second">Результат расчёта</string>
+    <style name="Theme.RoomPaint" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryVariant">@color/color_primary_dark</item>
+        <item name="colorSecondary">@color/color_accent</item>
+        <item name="android:statusBarColor">@color/color_primary_dark</item>
+        <item name="android:navigationBarColor">@color/screen_background</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
